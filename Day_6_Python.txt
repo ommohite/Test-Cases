@@ -1,0 +1,103 @@
+DAY 6 – PYTHON ANSWERS
+
+1. SLICING
+
+String:
+str = "welcome to my blog"
+
+1) print(str[3:18])
+Output:
+come to my blo
+
+2) print(str[2:14:2])
+Output:
+loet y
+
+3) print(str[:7])
+Output:
+welcome
+
+4) print(str[-9:-15])
+Output:
+(Empty string)
+
+Note: Negative slicing with a positive step cannot move from -9 to -15, so the result is empty.
+
+5) print(str[8:25:3])
+Output:
+tm l
+
+6) print(str[0:9:3])
+Output:
+wcm
+
+
+2. WHAT ARE THE FEATURES OF PYTHON?
+
+The main features of Python are:
+
+1. Easy to learn and easy to read.
+2. High-level programming language.
+3. Interpreted language.
+4. Dynamically typed language.
+5. Object-oriented programming support.
+6. Open-source and free.
+7. Portable and platform independent.
+8. Large standard library.
+9. Supports multiple programming paradigms.
+10. Used for web development, automation, data science, AI, and more.
+
+
+3. WHAT ARE THE LOGICAL OPERATORS?
+
+Logical operators are used to combine or reverse conditions.
+
+1. and – Returns True when both conditions are True.
+   Example: True and True → True
+
+2. or – Returns True when at least one condition is True.
+   Example: True or False → True
+
+3. not – Reverses the Boolean result.
+   Example: not True → False
+
+
+4. WHAT ARE BOOLEAN OPERATORS?
+
+Boolean operators work with Boolean values: True and False.
+
+The main Boolean/logical operators in Python are:
+- and
+- or
+- not
+
+Example:
+a = True
+b = False
+
+print(a and b)   # False
+print(a or b)    # True
+print(not a)     # False
+
+
+5. ENTER 3 NUMBERS AND FIND THEIR SUM AND AVERAGE
+
+Python program:
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+num3 = float(input("Enter third number: "))
+
+sum = num1 + num2 + num3
+average = sum / 3
+
+print("Sum =", sum)
+print("Average =", average)
+
+Example:
+Enter first number: 10
+Enter second number: 20
+Enter third number: 30
+
+Sum = 60.0
+Average = 20.0

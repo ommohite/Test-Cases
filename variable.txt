@@ -1,0 +1,119 @@
+Python Syntax
+it means the rules that we need to follow when we start to write the python code
+rules
+1.pythn is case sensitive   there are differences between 'A' and 'a'
+2.string placed in "" or ' '
+3.comment will start from #
+4.we do need to use the ;
+
+ex.
+print("hello python ") #correct 
+PRINT("hello pyton ") #incorrect
+A=10
+a=20
+res=A+a
+print("addition=",res)
+
+indentation
+it is the space at the begining of a line
+actually python uses the indentation to define a block of code
+
+comment 
+it is a special charecter which always placed at the begining of the line for the purpose
+1.when you do not want to execute that particular
+2.it works for the documentation  purpose
+
+
+variable 
+they are the container of the values and in python variable are in loosly typed means we do not define the data type first
+depending on the values the data type has associated
+to know the data type we use the type()
+variable name can be the combination of alphabet and numbers but can not be number and alphabet
+age21=87 #correct
+21age=87 #incorrect
+
+
+
+a=10
+age1=21.5
+age="JVM INSTITUTE"
+print("a=",a)
+print(type(a))
+print("age1=",a)
+print(type(age1))
+print("12age=",age)
+print(type(age))
+a,b,c=10,"jvm",3.2
+print("a=",a)
+print("b=",b)
+print("c=",c)
+
+
+
+built in function
+they are the already made function we just use to do some operation we use the parenthesis() after the name 
+ex.print()
+type()
+input()
+1.print() it is an output function which is used for showing or printing any thing such as result or any message in the output screen
+a,b,c=10,"jvm",3.2
+print("a=",a)
+print("b=",b)
+print("c=",c)
+print("we are exploring the python here")
+
+input()
+it is used for getting the input of the value for the variable at run time 
+#python code for variable example
+a=10,
+print("a=",a)
+b=input("enter the value for the variable=")
+print("b=",b)
+
+operators
+it is used for perform some operations and they are the symbol
+1.mathematical operatos
+they are used for doing the simple mathematical operations
++,-,*,/,%,**
+
+
+
+#python code for addition of two variables
+a=float(input("enter the first no="))
+b=float(input("enter the second no="))
+print("addition=",a+b)
+print("subtraction=",a-b)
+print("multiplication=",a*b)
+print("division=",a/b)
+print("modulus=",a%b)
+print("power=",a**2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

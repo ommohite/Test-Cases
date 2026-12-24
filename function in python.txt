@@ -1,0 +1,137 @@
+Return keyword
+it is used to return the result of the code to the calling function 
+#addition of two values using the return keyword returning a single value here
+def show(a,b):
+	return (a+b)
+res=show(10,20)#assigning a variable to the function
+print("Addition=",res)
+
+returning multiple values
+
+def show(a,b):
+	add=a+b
+	sub=a-b
+	multi=a*b
+	return add,sub,multi
+p=9
+q=8
+x,y,z=show(p,q)
+print(x)
+print(y)
+print(z)
+
+Default argument
+when you define the function and you have intialise the value to the variable at the time of function definition 
+def show(a=10,b=20):
+	return (a+b)
+res=show() 
+print("Addition=",res)
+
+default argument works when you have no arguments given into the function calling
+
+keyword argument
+when you pass the argument based only on position so instead of it you can specify by thier name 
+
+def show(a,b):
+	return (a+b)
+res=show(b=20,a=10) 
+print("Addition=",res)
+
+positional argument
+when you change the position of the value python does not sense it 
+def show(a,b):
+	print(a)
+	print(b)
+ show("jvm",21) 
+ after changing into the position
+ def show(a,b):
+	print(a)
+	print(b)
+ show(21,"jvm") 
+variable length argument
+when you have define a function you do not know about the number of arguments
+and for this we use *args
+
+def add(*numbers):
+	total=0
+	for num in numbers:
+		total=num+total
+	return total
+print(add(10,20))
+print(add(10,20,30))
+print(add(10,20,40,50))
+print(add(10,20,60,70))
+
+
+def show(*args):
+	print(args)
+show(10)
+show(90,80)
+show(45,67,90)
+
+
+keyword variable length argument
+we use **kwargs
+
+
+def stu(**data):
+	print(data)
+stu(name="jvm",age=20)
+stu(name="institute",age=10,city="pune")
+
+scope of  variables
+1.local variable
+2.global variable
+1.local variable
+a local variable that works inside the block of the function are known as local variable
+def check():
+	a=10 #here a is a local variable
+	print(a)
+check()
+2.global variable 
+a variable that works inside the program and defined outside the function
+
+a=10 #here a is a global variable
+def check():
+	
+	print(a)
+check()
+print(a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

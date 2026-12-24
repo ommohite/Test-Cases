@@ -1,0 +1,255 @@
+DAY 14 - PYTHON ANSWERS
+
+Reference:
+https://www.w3schools.com/python/default.asp
+
+1. PYTHON CLASSES / OBJECTS
+
+Class:
+A class is a blueprint or template used to create objects. It defines the properties and methods of an object.
+
+Object:
+An object is an instance of a class.
+
+Example:
+class Student:
+    name = "Rahul"
+
+s1 = Student()
+print(s1.name)
+
+
+2. PYTHON INHERITANCE
+
+Inheritance is a feature in Python where one class can use the properties and methods of another class.
+
+The class that gives properties and methods is called the Parent class.
+The class that receives them is called the Child class.
+
+Types of inheritance:
+1. Single inheritance
+2. Multiple inheritance
+3. Multilevel inheritance
+4. Hierarchical inheritance
+5. Hybrid inheritance
+
+Example:
+class Animal:
+    def eat(self):
+        print("Eating")
+
+class Dog(Animal):
+    def bark(self):
+        print("Barking")
+
+d = Dog()
+d.eat()
+d.bark()
+
+
+3. PYTHON ITERATORS
+
+An iterator is an object that allows us to access elements of a collection one by one.
+
+Two important functions are:
+iter() - creates an iterator.
+next() - returns the next element.
+
+Example:
+numbers = [10, 20, 30]
+
+x = iter(numbers)
+
+print(next(x))
+print(next(x))
+print(next(x))
+
+Output:
+10
+20
+30
+
+
+4. PYTHON POLYMORPHISM
+
+Polymorphism means "one name, many forms".
+
+It allows the same method or function to behave differently for different objects.
+
+Example:
+class Dog:
+    def sound(self):
+        print("Bark")
+
+class Cat:
+    def sound(self):
+        print("Meow")
+
+d = Dog()
+c = Cat()
+
+d.sound()
+c.sound()
+
+Output:
+Bark
+Meow
+
+
+5. PYTHON MODULES
+
+A module is a Python file containing functions, classes, or variables that can be reused in another Python program.
+
+Example:
+import math
+
+print(math.sqrt(25))
+
+Output:
+5.0
+
+Advantages of modules:
+1. Code can be reused.
+2. Reduces code duplication.
+3. Makes programs easier to manage.
+4. Makes code organized.
+
+
+6. WHAT IS PANDAS IN PYTHON?
+
+Pandas is an open-source Python library used for data analysis and data manipulation.
+
+It provides easy-to-use data structures for working with tabular data such as rows and columns.
+
+Example:
+import pandas as pd
+
+
+7. DIFFERENT TYPES OF DATA STRUCTURES IN PANDAS
+
+The two main data structures in Pandas are:
+
+1. Series
+2. DataFrame
+
+Series:
+A one-dimensional labeled data structure.
+
+DataFrame:
+A two-dimensional labeled data structure containing rows and columns.
+
+
+8. SIGNIFICANT FEATURES OF THE PANDAS LIBRARY
+
+Important features of Pandas are:
+
+1. Easy data manipulation.
+2. Handles missing data.
+3. Supports CSV and Excel files.
+4. Provides powerful data analysis functions.
+5. Supports filtering and sorting.
+6. Provides grouping and aggregation.
+7. Handles large datasets efficiently.
+8. Supports time-series data.
+9. Works well with NumPy and other Python libraries.
+
+
+9. DEFINE SERIES IN PANDAS
+
+A Series is a one-dimensional labeled array in Pandas.
+
+It can contain different types of data such as integers, strings, and floats.
+
+Example:
+import pandas as pd
+
+data = [10, 20, 30, 40]
+
+s = pd.Series(data)
+
+print(s)
+
+Output:
+0    10
+1    20
+2    30
+3    40
+dtype: int64
+
+
+10. DEFINE DATAFRAME IN PANDAS
+
+A DataFrame is a two-dimensional labeled data structure in Pandas.
+
+It consists of rows and columns, similar to a table or Excel spreadsheet.
+
+Example:
+import pandas as pd
+
+data = {
+    "Name": ["Rahul", "Amit"],
+    "Age": [22, 25]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+
+Output:
+    Name  Age
+0  Rahul   22
+1   Amit   25
+
+
+11. DIFFERENT WAYS TO CREATE A SERIES
+
+A Pandas Series can be created using different types of data.
+
+1. Using a List:
+
+import pandas as pd
+
+s = pd.Series([10, 20, 30])
+print(s)
+
+
+2. Using a Tuple:
+
+s = pd.Series((10, 20, 30))
+print(s)
+
+
+3. Using a Dictionary:
+
+s = pd.Series({"a": 10, "b": 20, "c": 30})
+print(s)
+
+
+4. Using a Scalar Value:
+
+s = pd.Series(10, index=["a", "b", "c"])
+print(s)
+
+
+5. Using a NumPy Array:
+
+import numpy as np
+import pandas as pd
+
+arr = np.array([10, 20, 30])
+s = pd.Series(arr)
+
+print(s)
+
+
+QUICK REVISION
+
+Class = Blueprint for creating objects.
+Object = Instance of a class.
+Inheritance = Acquiring properties and methods from another class.
+Iterator = Accesses elements one by one.
+Polymorphism = One name, many forms.
+Module = Reusable Python file.
+Pandas = Python library for data analysis.
+Series = One-dimensional labeled data.
+DataFrame = Two-dimensional data with rows and columns.
