@@ -1,5 +1,5 @@
-** JVM Data Engineering **
+  Data Engineering
 
-Module 1 --> Python Module 2 --> MySQL Module 3 --> BigData
-
-TestCases - 15 Done! Linux - Recorded Vid's
+--> Python  Module 1 
+--> MySQL   Module 2 
+--> BigData Module 3 
