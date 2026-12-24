@@ -1,0 +1,39 @@
+Python – 1st Day Questions & Answers
+
+Q1. What is Python?
+Python is a high-level, interpreted and easy-to-learn programming language. It is used for web development, data analysis, automation, AI, machine learning and many other applications.
+
+Q2. Python is an interpreted language. Explain.
+Python is called an interpreted language because Python code is executed by the Python interpreter. It executes the code step by step, so we do not need to compile the complete program separately before running it.
+
+Q3. What is the difference between Lists and Tuples?
+A list is a collection of items that can be changed after creation, so it is mutable. A tuple is a collection of items that cannot be changed after creation, so it is immutable. Lists use [] and tuples use ().
+
+Q4. What is PEP 8?
+PEP 8 is a style guide for writing Python code. It gives rules and recommendations about indentation, spaces, naming and code formatting. It helps us write clean and readable code.
+
+Q5. What are the key features of Python?
+The main features of Python are:
+- Easy to learn and read
+- Interpreted language
+- High-level language
+- Object-oriented
+- Dynamically typed
+- Open source
+- Portable
+- Large number of libraries
+
+Q6. How is memory managed in Python?
+Python manages memory automatically. It uses a private heap to store objects and has a memory manager to allocate and manage memory. Python also uses garbage collection to remove unused objects.
+
+Q7. What is PYTHONPATH?
+PYTHONPATH is an environment variable in Python. It tells Python where to look for modules and packages when we import them.
+
+Q8. What are Python Modules?
+A module is a Python file that contains code such as functions, variables and classes. We can import a module and reuse its code in another Python program. For example, math is a built-in Python module.
+
+Q9. What are Python Namespaces?
+A namespace is a place where Python stores names and their related objects. It helps Python identify variables, functions and classes uniquely. Examples are local namespace, global namespace and built-in namespace.
+
+Q10. What is a Garbage Collector?
+Garbage collector is a feature in Python that automatically removes objects which are no longer being used. It helps free the memory and keeps the program running efficiently.

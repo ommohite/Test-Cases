@@ -1,0 +1,104 @@
+Control structure
+it is sued for control the order of the execution of the program
+decision control statement
+in this type of  statement we give a condition here and based on the condition the statement get executed
+1.simple if 
+it contains only the true part if the condition is true then the statement get executed for the false there are no provision
+a=200
+if a>30:
+      print("a is greater than 30")
+2.if--else
+it is also a conditional statement which tell us the both things either the condition is true or false if condition  is true then true part(if part) will we executed otherwise else
+if condition:
+	statement
+else:
+	statement
+#write a python code to print the greater between two numbers
+a=10
+b=20
+if a>b:
+      print("a is big")
+else:
+      print("b is big")
+read the marks of 3 subjects print the average and result if result is more than 70 then pass otherwise fail
+
+positive or negative
+even or odd  if a%2==0
+eligible for voting or not
+
+
+3.if ---elif ------else
+it is used for giving the condition multiple times and when the condition not true it goes to check another condition
+
+if condition:
+	statement
+elif condition:	
+	statement
+else:	
+	statement
+#elif
+a=10
+if a==5:
+  print("a is equal to 5")
+elif a==3:
+  print("a is equal to 3")
+else:
+  print("out of range")
+
+Ameen 20:50
+a=int(input("enter your number : "))
+if a==5:
+  print("a is equal to 5")
+elif a==3:
+  print("a is equal to 3")  
+else:
+  print("a is out of range")
+
+
+if salary >=70000 and salary<=95000:
+	print("top rank")
+70000> <95000 top rank 
+50000>  <70000 middle rank
+lower rank
+
+salary = float(input("Enter salary of employee: "))
+if salary>=70000 and salary<=95000:
+  print("Top rank employee")
+elif salary>50000 and salary<700000:
+  print("Middle rank employee")
+else:
+  print("Lower Rank")
+
+
+
+marks = 100
+if marks >= 90 and marks <= 100 :
+    print("Grade : ", "A+")
+if marks >= 80 and marks <= 89 :
+    print("Grade : ", "A")
+if marks >= 70 and marks <= 79 :
+    print("Grade : ", "B+")
+if marks >= 60 and marks <= 69 :
+    print("Grade : ", "B")
+if marks >= 50 and marks <= 59 :
+    print("Grade : ", "C")
+if marks >= 40 and marks <= 49 :
+    print("Grade : ", "D")
+if marks < 40 :
+    print("Grade : ", "Fail")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

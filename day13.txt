@@ -1,0 +1,99 @@
+DAY 13 - PYTHON PROGRAMS
+
+1. Given two lists, create a third list l3 by picking odd-index elements from l1 and even-index elements from l2.
+
+l1 = [3, 6, 9, 12, 15, 18, 21]
+l2 = [4, 8, 12, 16, 20, 24, 28]
+
+l3 = l1[1::2] + l2[0::2]
+print(l3)
+
+Output:
+[6, 12, 18, 4, 12, 20, 28]
+
+
+2. Remove and add an item in a list.
+
+list1 = [54, 44, 27, 79, 91, 41]
+
+# Remove item
+list1.remove(27)
+
+# Add item
+list1.append(100)
+
+print(list1)
+
+Output:
+[54, 44, 79, 91, 41, 100]
+
+
+3. Count the occurrence of each element from a list.
+
+sample_list = [11, 45, 8, 11, 23, 45, 23, 45, 89]
+
+for item in sample_list:
+    print(item, ":", sample_list.count(item))
+
+Output:
+11 : 2
+45 : 3
+8 : 1
+11 : 2
+23 : 2
+45 : 3
+23 : 2
+45 : 3
+89 : 1
+
+Note: To print each element only once:
+
+for item in set(sample_list):
+    print(item, ":", sample_list.count(item))
+
+
+4. Create a Python set such that it shows the element from both lists in a pair.
+
+first_list = [2, 3, 4, 5, 6, 7, 8]
+second_list = [4, 9, 16, 25, 36, 49, 64]
+
+result = set(zip(first_list, second_list))
+print(result)
+
+Output:
+{(2, 4), (3, 9), (4, 16), (5, 25), (6, 36), (7, 49), (8, 64)}
+
+
+5. Find the intersection (common) of two sets and remove those elements from the first set.
+
+first_set = {23, 42, 65, 57, 78, 83, 29}
+second_set = {57, 83, 29, 67, 73, 43, 48}
+
+common = first_set.intersection(second_set)
+print("Intersection:", common)
+
+first_set.difference_update(second_set)
+print("First set after removing common elements:", first_set)
+
+Output:
+Intersection: {57, 83, 29}
+First set after removing common elements: {23, 42, 65, 78}
+
+
+6. Remove duplicates from a list, create a tuple, and find minimum and maximum number.
+
+sample_list = [87, 45, 41, 65, 94, 41, 99, 94]
+
+unique_list = list(set(sample_list))
+result_tuple = tuple(unique_list)
+
+print("Tuple:", result_tuple)
+print("Minimum:", min(result_tuple))
+print("Maximum:", max(result_tuple))
+
+Output:
+Tuple: (65, 99, 41, 45, 87, 94)
+Minimum: 41
+Maximum: 99
+
+Note: The order of elements in the tuple may be different because a set is unordered.

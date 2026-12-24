@@ -1,0 +1,209 @@
+String
+it is a group or sequence of charecters enclosed in inverted comma
+1.name='jvm's institute'
+print(name)
+here single line string and it is for normal string declaration
+2.name="jvm's institute"
+print(name)
+
+uses of string in data engineering
+it is used for storing the text based data
+name,city,email,dept,add
+string indexing
+each charecter in a string has a particular where they are stored
+name="jvm"
+print(name[2]) #positive indexing
+print(name[-1]) #negative indexing
+
+3.string slicing 
+it is used for extracting the part of the string we give the range during the extraction
+name="jvm pune"
+print("length of string=",len(name)
+print(name[0:5])#jvm p
+print(name[4:8])#pune
+print(name[0])
+4.len()
+it will calculate the length of the string
+5.string is immutable means once you have created the string you can not change it 
+name[1]="m"
+print(name) #this will not run as string always immutable
+print("length of string=",len(name))
+print(name[0:5])#jvm p
+print(name[4:8])#pune
+print(name[::-1])#reverse string
+name[1]="m"
+print(name)
+
+
+string function
+upper ()
+lower()
+capitalize()
+title()
+swapcase()
+name="Jvm Pune"
+name1="JVMPUNE"
+print(name.upper())
+print(name.upper())
+
+print(name.lower())
+
+print(name.capitalize())
+
+print(name.title())
+
+print(name.swapcase())
+
+
+
+
+6.strip()
+it is used for removing the spaces from the left and right
+name="                 Jvm Pune     "
+name=name.strip()
+print(name)
+a.lstrip()
+b.rstrip()
+name=name.lstrip()
+
+7.replace()
+it is used for replacing the string from the any other string
+replace(old,new)
+
+8.split()
+it is used to break a string into a list
+name="pratik,raj,mohit"
+print(name.split())
+"pratik","raj","mohit"
+9.join()
+it combines multiple string into one string
+name="Jvm            mumbai"
+print(name)
+name=" ".join(name.split())
+print(name)
+name=["pratik","raj","mohit"]
+newn="-".join(name)
+print(newn)
+ 
+10.find()
+it is used for find the position of charecter or substring
+name="Jvm mumbai"
+print(name.find('v'))
+
+11.count()
+it will check the no.of occurance of the charecter
+name="Jvm mumbai"
+print(name.count('m'))
+12.startswith()/endswith()
+it check whether a string starts with a particular value 
+name="Jvm mumbai"
+print(name.startswith('vm'))
+
+
+suppose we recieve employee data from a file 
+data="      pratik ,aditya ,mohit           "
+1.remove spaces        #strip()
+2.separte the value     #split()
+3.change each in proper format() #title
+name="  pratik ,aditya ,mohit   "
+print(name )
+name=name.strip()
+print(name[0] )
+name=name.split(",")
+print(name[0].upper() )
+print(name[1].title() )
+ 
+
+
+
+Given:
+data = "  raj,pune, cse  "
+How will you remove extra spaces?
+How will you convert anand to uppercase?
+How will you convert CSE to lowercase?
+How will you separate the name and city?
+How will you replace cse with CSE?
+How will you check whether the data starts with "raj"?
+How will you count how many times "a" appears?
+How will you check whether "cse" is present in the data?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

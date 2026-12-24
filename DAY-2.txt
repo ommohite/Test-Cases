@@ -1,0 +1,52 @@
+Python – Day 2 Questions & Answers
+
+Q1. What is the difference between Python Arrays and Lists?
+A list can store different types of data and is a built-in Python data type. An array usually stores elements of the same data type and is mainly used for numerical data. Lists are more commonly used in Python.
+
+Q2. What is Set?
+A set is a collection of unique and unordered elements. It does not allow duplicate values. Sets are written using curly brackets {}.
+
+Example:
+my_set = {1, 2, 3, 4}
+
+Q3. What is Frozen Set?
+A frozen set is an immutable version of a set. Once it is created, we cannot add or remove elements from it.
+
+Example:
+fs = frozenset([1, 2, 3])
+
+Q4. What is Byte?
+A byte is a data type in Python used to store a sequence of bytes. It is commonly used when working with binary data such as files and network data. Bytes are immutable.
+
+Q5. What is the difference between Set and Frozen Set?
+A set is mutable, so we can add or remove elements from it. A frozen set is immutable, so we cannot change its elements. Both store unique elements.
+
+Q6. Why are variables not declared in Python?
+Python is dynamically typed, so we do not need to declare the data type of a variable before using it. Python automatically identifies the data type based on the value assigned to the variable.
+
+Example:
+x = 10
+Here, Python automatically understands that x is an integer.
+
+Q7. What is Sequence?
+A sequence is a collection of elements arranged in a particular order. We can access its elements using their index. Examples of sequences are strings, lists and tuples.
+
+Q8. What is Mapping?
+Mapping is a data type that stores data in the form of key-value pairs. In Python, a dictionary is the main example of a mapping.
+
+Example:
+{"name": "Om", "age": 25}
+
+Q9. What is Dictionary?
+A dictionary is a collection of data stored in key-value pairs. Each key is unique and is used to access its corresponding value. Dictionaries are written using {}.
+
+Example:
+student = {"name": "Om", "age": 25}
+
+Q10. What is Range?
+Range is a built-in Python function used to generate a sequence of numbers. It is commonly used with loops.
+
+Example:
+range(1, 5)
+
+It generates numbers from 1 to 4, because the ending value is not included.

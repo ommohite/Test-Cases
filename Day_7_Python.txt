@@ -1,0 +1,228 @@
+DAY 7 – PYTHON
+
+1. What is range data type?
+Range is a built-in Python sequence type used to generate a sequence of numbers.
+Example:
+r = range(1, 6)
+print(list(r))
+Output: [1, 2, 3, 4, 5]
+
+
+2. What is user-defined data type?
+A user-defined data type is a data type created by the programmer according to the program's requirements.
+Example:
+class Student:
+    pass
+
+
+3. What are the control statements?
+Control statements control the flow of execution of a Python program.
+Main control statements include:
+1. if
+2. if...else
+3. while loop
+4. for loop
+5. break
+6. continue
+7. pass
+8. return
+
+
+4. Explain with one example each
+
+A) if statement
+It executes a block of code when a condition is True.
+
+Example:
+age = 20
+if age >= 18:
+    print("Eligible")
+
+Output:
+Eligible
+
+
+B) if...else statement
+It executes one block when the condition is True and another block when it is False.
+
+Example:
+num = 10
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+Output:
+Even
+
+
+C) while loop
+It repeatedly executes a block while the condition is True.
+
+Example:
+i = 1
+while i <= 3:
+    print(i)
+    i = i + 1
+
+Output:
+1
+2
+3
+
+
+D) for loop
+It is used to repeat a block of code for each item in a sequence.
+
+Example:
+for i in range(1, 4):
+    print(i)
+
+Output:
+1
+2
+3
+
+
+E) break statement
+It stops the loop immediately.
+
+Example:
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+
+Output:
+1
+2
+
+
+F) continue statement
+It skips the current iteration and continues with the next iteration.
+
+Example:
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+Output:
+1
+2
+4
+5
+
+
+G) pass statement
+It does nothing. It is used as a placeholder when a statement is required.
+
+Example:
+for i in range(3):
+    pass
+
+Output:
+No output
+
+
+H) return statement
+It ends a function and sends a value back to the caller.
+
+Example:
+def add(a, b):
+    return a + b
+
+print(add(10, 20))
+
+Output:
+30
+
+
+5. Write a program to find even number
+
+num = 10
+if num % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+Output:
+Even number
+
+
+6. Write a program to find odd number
+
+num = 7
+if num % 2 != 0:
+    print("Odd number")
+else:
+    print("Even number")
+
+Output:
+Odd number
+
+
+7. Display numbers from 1 to 10
+
+for i in range(1, 11):
+    print(i)
+
+Output:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+
+8. Display numbers from 100 to 110
+
+for i in range(100, 111):
+    print(i)
+
+Output:
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+
+
+9. Display even numbers from 100 to 110
+
+for i in range(100, 111):
+    if i % 2 == 0:
+        print(i)
+
+Output:
+100
+102
+104
+106
+108
+110
+
+
+10. Display odd numbers from 100 to 110
+
+for i in range(100, 111):
+    if i % 2 != 0:
+        print(i)
+
+Output:
+101
+103
+105
+107
+109

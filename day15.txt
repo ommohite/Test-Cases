@@ -1,0 +1,223 @@
+DAY 15 - PANDAS ANSWERS
+
+1. HOW WILL YOU ADD A COLUMN TO A PANDAS DATAFRAME?
+
+We can add a new column to a Pandas DataFrame by assigning a list or value to a new column name.
+
+Example:
+
+import pandas as pd
+
+data = {
+    "Name": ["Rahul", "Amit", "Neha"],
+    "Age": [22, 25, 23]
+}
+
+df = pd.DataFrame(data)
+
+df["City"] = ["Pune", "Mumbai", "Nashik"]
+
+print(df)
+
+Output:
+
+    Name  Age    City
+0  Rahul   22    Pune
+1   Amit   25  Mumbai
+2   Neha   23  Nashik
+
+
+2. HOW TO ADD AN INDEX, ROW, OR COLUMN TO A PANDAS DATAFRAME?
+
+Index:
+We can set an index using the set_index() method.
+
+Example:
+
+df = df.set_index("Name")
+
+Row:
+We can add a row using loc[].
+
+Example:
+
+df.loc[len(df)] = ["Akash", 24, "Pune"]
+
+Column:
+We can add a column by assigning values to a new column name.
+
+Example:
+
+df["Salary"] = [25000, 30000, 28000]
+
+
+3. HOW TO DELETE INDICES, ROWS OR COLUMNS FROM A PANDAS DATAFRAME?
+
+Rows can be deleted using drop() with the row index.
+
+Example:
+
+df = df.drop(0)
+
+A column can be deleted using drop() with axis=1.
+
+Example:
+
+df = df.drop("Age", axis=1)
+
+We can also use the inplace=True parameter to modify the original DataFrame.
+
+Example:
+
+df.drop("Age", axis=1, inplace=True)
+
+
+4. HOW TO RENAME THE INDEX OR COLUMNS OF A PANDAS DATAFRAME?
+
+We can use the rename() method to rename indexes or columns.
+
+Rename column:
+
+df.rename(columns={"Name": "Student_Name"}, inplace=True)
+
+Rename index:
+
+df.rename(index={0: "First", 1: "Second"}, inplace=True)
+
+
+5. HOW TO CONVERT A NUMPY ARRAY TO A DATAFRAME OF GIVEN SHAPE?
+
+We can use NumPy reshape() and then convert the array into a DataFrame using pd.DataFrame().
+
+Example:
+
+import numpy as np
+import pandas as pd
+
+arr = np.arange(12).reshape(3, 4)
+
+df = pd.DataFrame(arr)
+
+print(df)
+
+Output:
+
+   0  1  2   3
+0  0  1  2   3
+1  4  5  6   7
+2  8  9  10  11
+
+
+6. WHAT IS PANDAS NUMPY ARRAY?
+
+Pandas and NumPy are different Python libraries.
+
+NumPy provides an array object called ndarray, which is used for numerical and scientific calculations.
+
+Pandas uses NumPy internally and provides higher-level data structures such as Series and DataFrame for easier data analysis.
+
+A NumPy array can be converted into a Pandas DataFrame.
+
+Example:
+
+import numpy as np
+import pandas as pd
+
+arr = np.array([10, 20, 30])
+
+df = pd.DataFrame(arr)
+
+print(df)
+
+
+7. HOW CAN WE CONVERT DATAFRAME INTO AN EXCEL FILE?
+
+We can use the to_excel() method to save a DataFrame as an Excel file.
+
+Example:
+
+import pandas as pd
+
+data = {
+    "Name": ["Rahul", "Amit"],
+    "Age": [22, 25]
+}
+
+df = pd.DataFrame(data)
+
+df.to_excel("students.xlsx", index=False)
+
+The DataFrame is saved as students.xlsx.
+
+
+8. HOW CAN WE SORT THE DATAFRAME?
+
+We can use the sort_values() method to sort a DataFrame by one or more columns.
+
+Example:
+
+import pandas as pd
+
+data = {
+    "Name": ["Rahul", "Amit", "Neha"],
+    "Age": [25, 20, 23]
+}
+
+df = pd.DataFrame(data)
+
+df = df.sort_values("Age")
+
+print(df)
+
+For descending order:
+
+df = df.sort_values("Age", ascending=False)
+
+
+9. DEFINE GROUPBY IN PANDAS
+
+GroupBy in Pandas is used to group data based on one or more columns.
+
+It is useful for performing calculations such as sum, mean, count, minimum, and maximum on groups of data.
+
+Example:
+
+import pandas as pd
+
+data = {
+    "Department": ["IT", "HR", "IT", "HR"],
+    "Salary": [30000, 25000, 40000, 28000]
+}
+
+df = pd.DataFrame(data)
+
+result = df.groupby("Department")["Salary"].mean()
+
+print(result)
+
+GroupBy follows the basic idea:
+
+Split -> Apply -> Combine
+
+
+10. DEFINE REINDEXING
+
+Reindexing means changing or rearranging the index labels of a Pandas Series or DataFrame.
+
+It can be used to add new index labels, change the order of existing labels, or rearrange data according to a new index.
+
+Example:
+
+import pandas as pd
+
+data = {
+    "Name": ["Rahul", "Amit", "Neha"]
+}
+
+df = pd.DataFrame(data)
+
+df = df.reindex([2, 0, 1])
+
+print(df)
+
+Reindexing helps us organize data according to a required index order.

@@ -1,0 +1,354 @@
+Tuple
+
+A tuple is a commonly used data structure in Python which can contain multiple values of different data types.
+
+A tuple is immutable by nature.
+
+Immutable data structure -> When you create a data structure, you cannot change, add, or remove its elements later.
+
+We use round brackets () to create a tuple.
+
+student = ("raj", "mohit", "akash")
+
+In a tuple, elements are stored using indexes, and it allows duplicate values.
+
+
+1. Creating a tuple
+
+student = ("raj", "mohit", "akash", "mohit")
+
+print(student)
+print(type(student))
+
+Note: Tuple allows duplicate values.
+
+
+2. Creating an empty tuple
+
+student = ()
+
+print(student)
+print(type(student))
+
+
+3. Tuple with different values / mixed data types
+
+A tuple can contain different data types.
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print(student)
+
+
+4. Indexing in tuple and accessing elements
+
+Indexing in a tuple starts from 0.
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print(student[0])
+print(student[-2])     # negative indexing
+
+Tuple supports:
+- Positive indexing
+- Negative indexing
+
+
+5. Changing the element of a tuple
+
+NOT SUPPORTED
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+student[2] = "jvm"
+
+This gives:
+TypeError: 'tuple' object does not support item assignment
+
+Note: Tuple is immutable, so its existing elements cannot be changed.
+
+
+6. Tuple slicing
+
+Tuple supports slicing just like lists.
+
+It is used to extract a part of the tuple.
+
+Syntax:
+tuple[start:stop]
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print(student[2:4])
+print(student[::-1])
+print(student[0:5:2])     # step
+
+Tuple supports:
+- Slicing
+- Negative slicing
+- Step in slicing
+- Reverse slicing using [::-1]
+
+
+7. Length of tuple
+
+We use len() to find the number of elements.
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print(len(student))
+
+
+8. Adding elements into tuple
+
+NOT SUPPORTED
+
+Tuple does not have:
+- append()
+- insert()
+- extend()
+
+Example:
+
+student = ("raj", 10.5, 22)
+
+student.append("pune")
+
+This gives:
+AttributeError: 'tuple' object has no attribute 'append'
+
+Note: Tuple is immutable, so elements cannot be added after the tuple is created.
+
+However, you can create a new tuple:
+
+student = ("raj", 10.5, 22)
+
+student = student + ("pune",)
+
+print(student)
+
+Important: We did not modify the old tuple. We created a new tuple.
+
+
+9. Removing elements from tuple
+
+NOT SUPPORTED
+
+Tuple does not support:
+- remove()
+- pop()
+- clear()
+
+Example:
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+student.remove(22)
+
+This gives:
+AttributeError: 'tuple' object has no attribute 'remove'
+
+Note: Tuple is immutable, so elements cannot be removed from an existing tuple.
+
+
+del with tuple
+
+Deleting individual elements:
+NOT SUPPORTED
+
+student = ("raj", 10.5, 22, "mohit")
+
+del student[1]
+
+This gives an error because you cannot delete an individual element from a tuple.
+
+Deleting the entire tuple:
+SUPPORTED
+
+student = ("raj", 10.5, 22, "mohit")
+
+del student
+
+Note: del can delete the entire tuple variable, but it cannot delete individual elements.
+
+
+10. Searching for elements in tuple
+
+Tuple supports the in keyword.
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print("jvm" in student)
+
+Output:
+False
+
+not in
+
+print("jvm" not in student)
+
+Output:
+True
+
+Finding index using index()
+
+Tuple supports index().
+
+student = ("raj", 10.5, 22, "mohit", True)
+
+print(student.index(22))
+
+Output:
+2
+
+
+11. Sorting data in tuple
+
+sort()
+
+NOT SUPPORTED
+
+marks = (98, 45, 76, 34, 87)
+
+marks.sort()
+
+This gives:
+AttributeError: 'tuple' object has no attribute 'sort'
+
+Note: sort() modifies the original data structure, but a tuple cannot be modified because it is immutable.
+
+
+sorted()
+
+SUPPORTED
+
+sorted() does not modify the original tuple.
+
+Instead, it returns a new list.
+
+marks = (98, 45, 76, 34, 87)
+
+print("main tuple:", marks)
+
+newlist = sorted(marks)
+
+print("new list:", newlist)
+print("main tuple:", marks)
+
+Output:
+main tuple: (98, 45, 76, 34, 87)
+new list: [34, 45, 76, 87, 98]
+main tuple: (98, 45, 76, 34, 87)
+
+Important: sorted() works on a tuple, but its return value is a list.
+
+
+Reverse sorting
+
+marks = (98, 45, 76, 34, 87)
+
+newlist = sorted(marks, reverse=True)
+
+print(newlist)
+
+Output:
+[98, 87, 76, 45, 34]
+
+
+12. reverse() in tuple
+
+NOT SUPPORTED
+
+marks = (98, 45, 76, 34, 87)
+
+marks.reverse()
+
+This gives:
+AttributeError: 'tuple' object has no attribute 'reverse'
+
+Note: reverse() modifies the original data structure, but tuples cannot be modified.
+
+
+Reverse using slicing
+
+SUPPORTED
+
+marks = (98, 45, 76, 34, 87)
+
+newtuple = marks[::-1]
+
+print("new tuple:", newtuple)
+print("old tuple:", marks)
+
+Output:
+new tuple: (87, 34, 76, 45, 98)
+old tuple: (98, 45, 76, 34, 87)
+
+
+13. Nested tuple
+
+A tuple can contain another tuple.
+
+data = (
+    (10, 20),
+    (40, 50)
+)
+
+print(data[1][0])
+
+Output:
+40
+
+Note: Tuples can contain lists, and lists can contain tuples as well.
+
+Example:
+
+data = (
+    [10, 20],
+    [30, 40]
+)
+
+print(data[0][1])
+
+Output:
+20
+
+
+Quick comparison with List
+
+Operation                    List        Tuple
+Create                       []          ()
+Mutable                      Yes         No
+Indexing                     Yes         Yes
+Negative indexing            Yes         Yes
+Slicing                      Yes         Yes
+Duplicate values             Yes         Yes
+Mixed data types             Yes         Yes
+len()                        Yes         Yes
+append()                     Yes         No - Immutable
+insert()                     Yes         No - Immutable
+extend()                     Yes         No - Immutable
+remove()                     Yes         No - Immutable
+pop()                        Yes         No - Immutable
+clear()                      Yes         No - Immutable
+del individual element      Yes         No - Immutable
+del entire object            Yes         Yes
+in                           Yes         Yes
+not in                       Yes         Yes
+index()                      Yes         Yes
+sort()                       Yes         No - Modifies object
+sorted()                     Yes         Yes - Returns new list
+reverse()                    Yes         No - Modifies object
+[::-1]                       Yes         Yes
+Nested structure              Yes         Yes
+
+
+Main thing to remember
+
+List = mutable -> can change, add and remove elements.
+
+Tuple = immutable -> cannot change, add or remove elements.
+
+Whenever an operation would modify the existing tuple, it is generally not supported.
+
+Operations that only read the tuple or create a new object, such as indexing, slicing, len(), in, index(), and sorted(), are supported.

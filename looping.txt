@@ -1,0 +1,320 @@
+Nested if
+when a if inside an if is known as nested if
+if condition:
+	if condition:
+		statement
+	else:
+		statement
+else:
+	if condition:
+		statement
+	else:
+		statement
+#write a python code to find out the greatest number between the three numbers using nested if
+a=10
+b=20
+c=30
+if a>b:
+	if a>c:
+		print("a is big")
+	else:
+		print("c is big")
+else:
+	if b>c:
+		print("b is big")
+	else:
+		print("c is big")
+
+
+
+Real world login system
+uname="jvm"
+pass="jvm123"
+
+if uname="jvm":
+	if pass="jvm123":
+		print("successful login")
+	else:
+		print(please enter correct password)
+else:
+	print("username not found")
+
+ case study using ETL
+imagine a school has student marks in a list
+1.extract
+student=[["Rupesh",90],["Anjali",85],["Pratik",80]]
+print(student[0])
+
+2.transformation
+now we want to classify students
+1.marks must be between 0 and 100
+if marks are valid
+a.40 or above -pass
+b.below 40 print fail
+c.marks greater than 75 or above print excellent
+student=[["Rupesh",90],["Anjali",85],["kumar",30]]
+stu1=student[0]
+stu2=student[1]
+stu3=student[2] #extract
+if stu1[1]>=0 and stu1[1]<=100:
+	if stu1[1]>=40:	
+		stu1.append("pass")
+		if stu1[1]>=75:	
+stu1.append("excellent")
+else:
+	print("marks are not valid")
+print(stu1)
+
+
+Loop 
+it is also known as the iterative statement and it helps you to perform the repeatitive task so that you will refer the loop
+we have three essential components of the loop
+1.initialisation (start)
+2.condition (stop)
+3.increment/decrement
+we have 2 loops in python
+1.for loop
+syntax :
+	for var in sequence:
+		body of loop
+for loop is used for traversing into the data of the data structure 
+marks=[100,40,50,60,45]
+for var in marks:
+	print(var)
+
+
+
+ student = {
+    "name": "Rupesh",
+    "age": 21,
+    "marks": 90,
+    "city": "Pune"
+}
+
+print(student)
+
+
+
+range()
+it is used for generating the list of numbers or data 
+syntax
+range(start,stop,step)
+start and step are optional
+for var in range(10):
+	print(var)
+
+or
+for var in range(0,11,1):
+	print(var)
+
+
+#Write the python code to print the table of 2 till 20
+
+for var in range(2,21,2):
+	print(var)
+
+#Write a python code to print the all multiple of 9 from 51 to 99  
+
+#write the python code to print the even no between  90 to 101
+#write the python code to print the odd no between 131 to 140
+for i in range(100,91,-2):
+  print(i)
+
+for var in range (10,0,-2):
+  print(var)
+#write a python code to print the sum of all even no between 0 to 11
+
+sum=0
+for var in range(0,11,2):
+	sum=sum +var
+print(sum)
+
+iteration 0
+sum=0
+
+iteration 2
+sum=0+2
+sum=2
+
+iteration 4
+sum=2+4
+sum=6
+
+iteration 6
+sum=sum+var
+sum=6+6
+sum=12
+
+iteration 8
+sum=sum+var
+sum=12+8
+sum=20
+
+sum=20+10
+sum=30
+
+
+nested for loop
+a loop inside another loop known as nested loop
+here we have two loop one is outer loop and another one is inner loop
+if outer loop is correct then it goes in inner loop otherwise will not move
+
+for each and every value of the outer loop inner loop will get executed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
